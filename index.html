@@ -1,338 +1,310 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Alex Morgan — Full-Stack Developer</title>
-<meta name="description" content="Portfolio of Alex Morgan, full-stack developer.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jhon Mark — Full-Stack Developer</title>
+    <meta name="description" content="Portfolio of Jhon Mark, full-stack developer.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<!--
-  ============================================================
-  CUSTOMIZE ME:
-  - Replace "Alex Morgan" and all placeholder text below
-  - Swap project links / repo links in the PROJECTS section
-  - Update SKILLS nodes and EXPERIENCE timeline
-  - Update social links + email in CONTACT / footer
-  ============================================================
--->
+    <div class="grid-overlay" aria-hidden="true"></div>
 
-<div class="grid-overlay" aria-hidden="true"></div>
+    <!-- ================= NAV ================= -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="#top" class="brand">
+                <span class="brand-mark">JM</span>
+                <span class="brand-text">Jhon<em>Mark</em></span>
+            </a>
 
-<!-- ================= NAV ================= -->
-<header class="site-header">
-  <div class="header-inner">
-    <a href="#top" class="brand">
-      <span class="brand-mark">AM</span>
-      <span class="brand-text">ALEX<em>MORGAN</em></span>
-    </a>
+            <nav class="main-nav" id="main-nav">
+                <a href="#hero" class="nav-link">00 / Home</a>
+                <a href="#about" class="nav-link">01 / About</a>
+                <a href="#skills" class="nav-link">02 / Skills</a>
+                <a href="#projects" class="nav-link">03 / Work</a>
+                <!-- <a href="#experience" class="nav-link">04 / Experience</a> -->
+                <a href="#contact" class="nav-link">05 / Contact</a>
+            </nav>
 
-    <nav class="main-nav" id="main-nav">
-      <a href="#about" class="nav-link">01 / About</a>
-      <a href="#skills" class="nav-link">02 / Skills</a>
-      <a href="#projects" class="nav-link">03 / Work</a>
-      <a href="#experience" class="nav-link">04 / Experience</a>
-      <a href="#contact" class="nav-link">05 / Contact</a>
-    </nav>
-
-    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="main-nav">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
-</header>
-
-<main id="top">
-
-  <!-- ================= HERO ================= -->
-  <section class="hero" id="hero">
-    <div class="hero-inner">
-      <p class="eyebrow mono"><span class="dot"></span> AVAILABLE FOR NEW PROJECTS — Q3 2026</p>
-
-      <h1 class="hero-title">
-        <span class="hero-title-line">Building</span>
-        <span class="hero-title-line accent">interfaces</span>
-        <span class="hero-title-line">that hold up<span class="typed-cursor" id="typed-cursor"></span></span>
-      </h1>
-
-      <p class="hero-sub">
-        I'm Alex Morgan — a full-stack developer specced for products that need to be
-        fast, accessible, and built to spec. Currently designing and shipping web
-        applications end to end.
-      </p>
-
-      <div class="hero-actions">
-        <a href="#projects" class="btn btn-primary">View the work</a>
-        <a href="#contact" class="btn btn-outline">Get in touch</a>
-      </div>
-    </div>
-
-    <div class="hero-coords mono" aria-hidden="true">
-      <span>N 40°42'46"</span>
-      <span>W 74°00'21"</span>
-      <span>REV. 04</span>
-    </div>
-  </section>
-
-  <!-- ============== TITLE BLOCK STRIP (signature element) ============== -->
-  <div class="title-block mono">
-    <div class="tb-field"><span class="tb-label">DRAWN BY</span><span class="tb-value">A. MORGAN</span></div>
-    <div class="tb-field"><span class="tb-label">SHEET</span><span class="tb-value">01 OF 05</span></div>
-    <div class="tb-field"><span class="tb-label">SCALE</span><span class="tb-value">1:1</span></div>
-    <div class="tb-field"><span class="tb-label">STATUS</span><span class="tb-value tb-status">APPROVED</span></div>
-    <div class="tb-field"><span class="tb-label">DATE</span><span class="tb-value" id="tb-date">—</span></div>
-  </div>
-
-  <!-- ================= ABOUT ================= -->
-  <section class="section" id="about">
-    <div class="section-inner">
-      <p class="section-num mono">01</p>
-      <h2 class="section-title">About</h2>
-
-      <div class="about-grid">
-        <div class="about-copy">
-          <p>
-            I've spent the last several years turning specs and sketches into
-            products people actually use — from internal tools to customer-facing
-            apps. I care about the details that don't show up in a screenshot:
-            load times, keyboard access, what happens when the network drops.
-          </p>
-          <p>
-            Outside of client work, I contribute to a couple of open-source
-            libraries and spend too much time tuning my terminal setup.
-          </p>
-          <ul class="about-facts mono">
-            <li><span>Based in</span> Remote / Worldwide</li>
-            <li><span>Focus</span> Web Applications, Design Systems</li>
-            <li><span>Currently</span> Senior Engineer @ Placeholder Co.</li>
-          </ul>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false"
+                aria-controls="main-nav">
+                <span></span><span></span><span></span>
+            </button>
         </div>
+    </header>
 
-        <div class="about-panel">
-          <div class="panel-header mono">FIG. 01 — STACK OVERVIEW</div>
-          <div class="panel-body">
-            <div class="stat">
-              <span class="stat-num" data-count="7">0</span>
-              <span class="stat-label">years shipping code</span>
+    <main id="top">
+
+        <!-- ================= HERO ================= -->
+        <section class="hero" id="hero">
+            <div class="hero-inner">
+                <!-- <p class="eyebrow mono"><span class="dot"></span> AVAILABLE FOR NEW PROJECTS — Q3 2026</p> -->
+
+                <h1 class="hero-title">
+                    <span class="hero-title-line">Building</span>
+                    <span class="hero-title-line accent">interfaces</span>
+                    <span class="hero-title-line">that hold up<span class="typed-cursor"
+                            id="typed-cursor"></span></span>
+                </h1>
+
+                <p class="hero-sub">
+                    I'm Jhon Mark — a full-stack developer specced for products that need to be
+                    fast, accessible, and built to spec. Currently designing and shipping web
+                    applications end to end.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">View the work</a>
+                    <a href="#contact" class="btn btn-outline">Get in touch</a>
+                </div>
             </div>
-            <div class="stat">
-              <span class="stat-num" data-count="40">0</span>
-              <span class="stat-label">projects delivered</span>
+        </section>
+
+        <!-- ============== TITLE BLOCK STRIP (signature element) ============== -->
+        <div class="title-block mono">
+            <div class="tb-field"><span class="tb-label">DRAWN BY</span><span class="tb-value">JM. MARK</span></div>
+            <div class="tb-field"><span class="tb-label">SHEET</span><span class="tb-value">01 OF 05</span></div>
+            <div class="tb-field"><span class="tb-label">SCALE</span><span class="tb-value">1:1</span></div>
+            <div class="tb-field"><span class="tb-label">STATUS</span><span class="tb-value tb-status">APPROVED</span>
             </div>
-            <div class="stat">
-              <span class="stat-num" data-count="12">0</span>
-              <span class="stat-label">teams collaborated with</span>
+            <div class="tb-field"><span class="tb-label">DATE</span><span class="tb-value" id="tb-date">—</span></div>
+        </div>
+
+        <!-- ================= ABOUT ================= -->
+        <section class="section" id="about">
+            <div class="section-inner">
+                <p class="section-num mono">01</p>
+                <h2 class="section-title">About</h2>
+
+                <div class="about-grid">
+                    <div class="about-copy">
+                        <p>
+                            Hi! I'm <strong>Jhon Mark Adelan</strong>, a Bachelor of Science in
+                            Information Technology (BSIT) student who is passionate about web
+                            development and software development. I enjoy learning new technologies
+                            and creating simple, functional, and user-friendly applications.
+                        </p>
+
+                        <p>
+                            I have experience building projects using HTML, CSS, JavaScript, Python,
+                            Flask, and MySQL. I'm continuously improving my skills through academic
+                            projects and personal practice, and I'm always eager to learn something
+                            new in the field of technology.
+                        </p>
+
+                        <ul class="about-facts mono">
+                            <li><span>Name</span> Jhon Mark Adelan</li>
+                            <li><span>Status</span> BSIT Student</li>
+                            <li><span>Focus</span> Web Development, Python, Flask, MySQL</li>
+                            <li><span>Currently</span> Learning Full-Stack Development</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="about-panel">
+                    <div class="panel-header mono">FIG. 01 — STACK OVERVIEW</div>
+                    <div class="panel-body">
+                        <div class="stat">
+                            <span class="stat-num" data-count="2">0</span>
+                            <span class="stat-label">years shipping code</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-num" data-count="1">0</span>
+                            <span class="stat-label">projects delivered</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-num" data-count="4">0</span>
+                            <span class="stat-label">teams collaborated with</span>
+                        </div>
+                    </div>
+                </div>
             </div>
-          </div>
+            </div>
+        </section>
+
+        <!-- ================= SKILLS (circuit board) ================= -->
+        <section class="section section-alt" id="skills">
+            <div class="section-inner">
+                <p class="section-num mono">02</p>
+                <h2 class="section-title">Skills</h2>
+                <p class="section-lead">The circuit — tools and languages wired into daily work.</p>
+
+                <div class="circuit" id="circuit">
+                    <svg class="circuit-lines" viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true">
+                        <path d="M100,50 H300 V150 H500" />
+                        <path d="M100,150 H250 V250 H450" />
+                        <path d="M300,150 V250 H700" />
+                        <path d="M500,50 H700 V150 H900" />
+                        <path d="M700,150 V50 H900" />
+                        <path d="M450,250 H650 V150" />
+                    </svg>
+
+                    <div class="node-grid">
+                        <button class="node" style="--x:10%; --y:16%;" data-skill="C# Windows Applications and OOP">
+                            <span class="node-dot"></span><span class="node-label">C#</span>
+                        </button>
+                    
+                        <button class="node" style="--x:30%; --y:50%;" data-skill="Java Programming and Object-Oriented Programming">
+                            <span class="node-dot"></span><span class="node-label">Java</span>
+                        </button>
+                    
+                        <button class="node" style="--x:50%; --y:16%;" data-skill="Python for Web Development and Automation">
+                            <span class="node-dot"></span><span class="node-label">Python</span>
+                        </button>
+                    
+                        <button class="node" style="--x:70%; --y:50%;" data-skill="PHP Laravel Framework for Web Applications">
+                            <span class="node-dot"></span><span class="node-label">Laravel</span>
+                        </button>
+                    
+                        <button class="node" style="--x:90%; --y:16%;" data-skill="Relational Database Management with MySQL">
+                            <span class="node-dot"></span><span class="node-label">MySQL</span>
+                        </button>
+                    
+                        <button class="node" style="--x:25%; --y:83%;" data-skill="HTML, CSS, and JavaScript for Frontend Development">
+                            <span class="node-dot"></span><span class="node-label">HTML/CSS/JS</span>
+                        </button>
+                    
+                        <button class="node" style="--x:65%; --y:83%;" data-skill="Building Full-Stack Web Applications">
+                            <span class="node-dot"></span><span class="node-label">Web Development</span>
+                        </button>
+                    </div>
+                </div>
+                <p class="circuit-hint mono" id="circuit-hint">TAP A NODE FOR DETAIL →</p>
+            </div>
+        </section>
+
+        <!-- ================= PROJECTS ================= -->
+        <section class="section" id="projects">
+            <div class="section-inner">
+                <p class="section-num mono">03</p>
+                <h2 class="section-title">Selected Work</h2>
+
+                <div class="project-list">
+
+                    <article class="project-card">
+                        <div class="project-meta mono">
+                            <span>PROJECT / 01</span>
+                            <span>2026</span>
+                        </div>
+                    
+                        <h3 class="project-title">Personal Portfolio Website</h3>
+                    
+                        <p class="project-desc">
+                            A responsive personal portfolio website created to showcase my skills,
+                            projects, and background as a BSIT student. It features a modern user
+                            interface, smooth animations, and a clean layout built using web
+                            technologies.
+                        </p>
+                    
+                        <div class="project-tags mono">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                    
+                        <div class="project-links">
+                            <a href="#" class="link-arrow">Live Demo →</a>
+                            <a href="#" class="link-arrow">Source Code →</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= EXPERIENCE =================
+        <section class="section section-alt" id="experience">
+            <div class="section-inner">
+                <p class="section-num mono">04</p>
+                <h2 class="section-title">Experience</h2>
+
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker mono">2023 — NOW</div>
+                        <div class="timeline-body">
+                            <h3>Senior Engineer, Placeholder Co.</h3>
+                            <p>Leading front-end architecture for the core product; mentoring two engineers; owns the
+                                design-system roadmap.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker mono">2020 — 2023</div>
+                        <div class="timeline-body">
+                            <h3>Full-Stack Developer, Studio Nine</h3>
+                            <p>Built and shipped client web applications end to end, from API design to deployment.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker mono">2018 — 2020</div>
+                        <div class="timeline-body">
+                            <h3>Junior Developer, Fieldstone Labs</h3>
+                            <p>Started on internal tooling, moved into customer-facing feature work within the first
+                                year.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section> -->
+
+        <!-- ================= CONTACT ================= -->
+        <section class="section section-alt"  id="contact">
+            <div class="section-inner">
+                <p class="section-num mono">05</p>
+                <h2 class="section-title">Contact</h2>
+                <p class="section-lead">Have a project in mind? Send the brief over.</p>
+
+                <div class="contact-grid">
+                    <form class="contact-form" id="contact-form" novalidate>
+                        <div class="form-row">
+                            <label for="name" class="mono">NAME</label>
+                            <input type="text" id="name" name="name" required>
+                            <span class="field-error" id="err-name"></span>
+                        </div>
+                        <div class="form-row">
+                            <label for="email" class="mono">EMAIL</label>
+                            <input type="email" id="email" name="email" required>
+                            <span class="field-error" id="err-email"></span>
+                        </div>
+                        <div class="form-row">
+                            <label for="message" class="mono">MESSAGE</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                            <span class="field-error" id="err-message"></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary" id="submit-btn">Send message</button>
+                        <p class="form-status mono" id="form-status" role="status" aria-live="polite"></p>
+                    </form>
+
+                    <div class="contact-side mono">
+                        <a href="mailto:jhonmarkadelan01@gmail.com" class="contact-line">jhonmarkadelan01@gmail.com</a>
+                        <a href="https://github.com/Jhonmark767" class="contact-line">https://github.com/Jhonmark767</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="site-footer section-alt">
+        <div class="title-block mono">
+            <div class="tb-field"><span class="tb-label">PROJECT</span><span class="tb-value">PORTFOLIO V1</span></div>
+            <div class="tb-field"><span class="tb-label">SHEET</span><span class="tb-value">05 OF 05</span></div>
+            <div class="tb-field"><span class="tb-label">© <span id="year"></span></span><span class="tb-value">Jhon
+                    Mark</span></div>
         </div>
-      </div>
-    </div>
-  </section>
+        <button class="back-to-top" id="back-to-top" aria-label="Back to top">↑ TOP</button>
+    </footer>
 
-  <!-- ================= SKILLS (circuit board) ================= -->
-  <section class="section section-alt" id="skills">
-    <div class="section-inner">
-      <p class="section-num mono">02</p>
-      <h2 class="section-title">Skills</h2>
-      <p class="section-lead">The circuit — tools and languages wired into daily work.</p>
+    <div class="toast" id="node-toast" role="status" aria-live="polite"></div>
 
-      <div class="circuit" id="circuit">
-        <svg class="circuit-lines" viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true">
-          <path d="M100,50 H300 V150 H500" />
-          <path d="M100,150 H250 V250 H450" />
-          <path d="M300,150 V250 H700" />
-          <path d="M500,50 H700 V150 H900" />
-          <path d="M700,150 V50 H900" />
-          <path d="M450,250 H650 V150" />
-        </svg>
-
-        <div class="node-grid">
-          <button class="node" style="--x:10%; --y:16%;" data-skill="React &amp; Next.js">
-            <span class="node-dot"></span><span class="node-label">React</span>
-          </button>
-          <button class="node" style="--x:30%; --y:50%;" data-skill="TypeScript / JavaScript (ES2023)">
-            <span class="node-dot"></span><span class="node-label">TypeScript</span>
-          </button>
-          <button class="node" style="--x:50%; --y:16%;" data-skill="Node.js & REST/GraphQL APIs">
-            <span class="node-dot"></span><span class="node-label">Node.js</span>
-          </button>
-          <button class="node" style="--x:70%; --y:50%;" data-skill="PostgreSQL, Redis, data modeling">
-            <span class="node-dot"></span><span class="node-label">PostgreSQL</span>
-          </button>
-          <button class="node" style="--x:90%; --y:16%;" data-skill="AWS, Docker, CI/CD pipelines">
-            <span class="node-dot"></span><span class="node-label">Cloud &amp; DevOps</span>
-          </button>
-          <button class="node" style="--x:25%; --y:83%;" data-skill="Design systems, Figma-to-code">
-            <span class="node-dot"></span><span class="node-label">Design Systems</span>
-          </button>
-          <button class="node" style="--x:65%; --y:83%;" data-skill="Accessibility (WCAG 2.2 AA)">
-            <span class="node-dot"></span><span class="node-label">Accessibility</span>
-          </button>
-        </div>
-      </div>
-      <p class="circuit-hint mono" id="circuit-hint">TAP A NODE FOR DETAIL →</p>
-    </div>
-  </section>
-
-  <!-- ================= PROJECTS ================= -->
-  <section class="section" id="projects">
-    <div class="section-inner">
-      <p class="section-num mono">03</p>
-      <h2 class="section-title">Selected Work</h2>
-
-      <div class="project-list">
-
-        <article class="project-card">
-          <div class="project-meta mono">
-            <span>PROJECT / 01</span>
-            <span>2026</span>
-          </div>
-          <h3 class="project-title">Ledger — Finance Dashboard</h3>
-          <p class="project-desc">
-            A real-time dashboard for tracking multi-account spend, built with
-            Next.js and a Postgres event pipeline. Reduced monthly reconciliation
-            time from days to minutes for the internal finance team.
-          </p>
-          <div class="project-tags mono">
-            <span>Next.js</span><span>PostgreSQL</span><span>D3.js</span>
-          </div>
-          <div class="project-links">
-            <a href="#" class="link-arrow">View case study →</a>
-            <a href="#" class="link-arrow">Source →</a>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-meta mono">
-            <span>PROJECT / 02</span>
-            <span>2025</span>
-          </div>
-          <h3 class="project-title">Northwind UI — Design System</h3>
-          <p class="project-desc">
-            A component library and token system shared across five product
-            teams, cutting new-feature build time by roughly a third and
-            unifying the visual language across the platform.
-          </p>
-          <div class="project-tags mono">
-            <span>React</span><span>Storybook</span><span>Tokens Studio</span>
-          </div>
-          <div class="project-links">
-            <a href="#" class="link-arrow">View case study →</a>
-            <a href="#" class="link-arrow">Source →</a>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-meta mono">
-            <span>PROJECT / 03</span>
-            <span>2024</span>
-          </div>
-          <h3 class="project-title">Fieldwork — Offline-First Survey App</h3>
-          <p class="project-desc">
-            A progressive web app for researchers collecting data in
-            low-connectivity areas, syncing automatically once a signal
-            is available. Used across three field studies.
-          </p>
-          <div class="project-tags mono">
-            <span>PWA</span><span>IndexedDB</span><span>Service Workers</span>
-          </div>
-          <div class="project-links">
-            <a href="#" class="link-arrow">View case study →</a>
-            <a href="#" class="link-arrow">Source →</a>
-          </div>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= EXPERIENCE ================= -->
-  <section class="section section-alt" id="experience">
-    <div class="section-inner">
-      <p class="section-num mono">04</p>
-      <h2 class="section-title">Experience</h2>
-
-      <div class="timeline">
-        <div class="timeline-item">
-          <div class="timeline-marker mono">2023 — NOW</div>
-          <div class="timeline-body">
-            <h3>Senior Engineer, Placeholder Co.</h3>
-            <p>Leading front-end architecture for the core product; mentoring two engineers; owns the design-system roadmap.</p>
-          </div>
-        </div>
-        <div class="timeline-item">
-          <div class="timeline-marker mono">2020 — 2023</div>
-          <div class="timeline-body">
-            <h3>Full-Stack Developer, Studio Nine</h3>
-            <p>Built and shipped client web applications end to end, from API design to deployment.</p>
-          </div>
-        </div>
-        <div class="timeline-item">
-          <div class="timeline-marker mono">2018 — 2020</div>
-          <div class="timeline-body">
-            <h3>Junior Developer, Fieldstone Labs</h3>
-            <p>Started on internal tooling, moved into customer-facing feature work within the first year.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= CONTACT ================= -->
-  <section class="section" id="contact">
-    <div class="section-inner">
-      <p class="section-num mono">05</p>
-      <h2 class="section-title">Contact</h2>
-      <p class="section-lead">Have a project in mind? Send the brief over.</p>
-
-      <div class="contact-grid">
-        <form class="contact-form" id="contact-form" novalidate>
-          <div class="form-row">
-            <label for="name" class="mono">NAME</label>
-            <input type="text" id="name" name="name" required>
-            <span class="field-error" id="err-name"></span>
-          </div>
-          <div class="form-row">
-            <label for="email" class="mono">EMAIL</label>
-            <input type="email" id="email" name="email" required>
-            <span class="field-error" id="err-email"></span>
-          </div>
-          <div class="form-row">
-            <label for="message" class="mono">MESSAGE</label>
-            <textarea id="message" name="message" rows="5" required></textarea>
-            <span class="field-error" id="err-message"></span>
-          </div>
-          <button type="submit" class="btn btn-primary" id="submit-btn">Send message</button>
-          <p class="form-status mono" id="form-status" role="status" aria-live="polite"></p>
-        </form>
-
-        <div class="contact-side mono">
-          <a href="mailto:hello@alexmorgan.dev" class="contact-line">hello@alexmorgan.dev</a>
-          <a href="#" class="contact-line">GitHub ↗</a>
-          <a href="#" class="contact-line">LinkedIn ↗</a>
-          <a href="#" class="contact-line">Resume (PDF) ↗</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-</main>
-
-<!-- ================= FOOTER ================= -->
-<footer class="site-footer">
-  <div class="title-block mono">
-    <div class="tb-field"><span class="tb-label">PROJECT</span><span class="tb-value">PORTFOLIO V1</span></div>
-    <div class="tb-field"><span class="tb-label">SHEET</span><span class="tb-value">05 OF 05</span></div>
-    <div class="tb-field"><span class="tb-label">© <span id="year"></span></span><span class="tb-value">ALEX MORGAN</span></div>
-  </div>
-  <button class="back-to-top" id="back-to-top" aria-label="Back to top">↑ TOP</button>
-</footer>
-
-<div class="toast" id="node-toast" role="status" aria-live="polite"></div>
-
-<script src="index.js"></script>
+    <script src="index.js"></script>
 </body>
+
 </html>
