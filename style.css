@@ -653,8 +653,8 @@ main, header, footer{ position: relative; z-index: 1; }
     position: fixed;
     top: 65px;
     left: 0;
-    right: 0;
-    bottom: 0;
+    width: 100%;
+    height: calc(100vh - 65px);
     background: var(--ink-900);
     flex-direction: column;
     align-items: flex-start;
